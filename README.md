@@ -17,11 +17,10 @@ The solution includes a PostgreSQL database schema, sample data, transfer fee ca
 
 ## 2. Prerequisites
 
-- JDK version configured in `pom.xml`
+- JDK 25
 - IntelliJ IDEA or another Java IDE
 - Maven
-- PostgreSQL, or Docker Desktop for the containerised setup
-- Postman or another HTTP client for API testing
+- PostgreSQL 18, or Docker Desktop for the containerised setup
 
 ## 3. Running the Application Locally
 
